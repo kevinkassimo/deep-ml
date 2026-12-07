@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:10:49.771Z",
+  "generated_at": "2026-12-07T01:17:13.016Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -191,6 +191,19 @@
       "path": "problems/0016-feature-scaling-implementation",
       "first_solved_at": "2026-12-07T01:10:46.519Z",
       "last_pushed_at": "2026-12-07T01:10:46.519Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:34": {
+      "kind": "problem",
+      "id": "34",
+      "title": "One-Hot Encoding of Nominal Values",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/34",
+      "path": "problems/0034-one-hot-encoding-of-nominal-values",
+      "first_solved_at": "2026-12-07T01:17:12.349Z",
+      "last_pushed_at": "2026-12-07T01:17:12.349Z",
       "language": "python",
       "lines": 9
     }

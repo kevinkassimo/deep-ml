@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:36:09.603Z",
+  "generated_at": "2026-12-08T07:45:44.872Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -332,6 +332,17 @@
       "path": "math/0031-regularization-and-generalization",
       "first_solved_at": "2026-12-08T07:36:08.398Z",
       "last_pushed_at": "2026-12-08T07:36:08.398Z"
+    },
+    "math:39": {
+      "kind": "math",
+      "id": "39",
+      "title": "Bias–Variance Decomposition",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/39",
+      "path": "math/0039-bias-variance-decomposition",
+      "first_solved_at": "2026-12-08T07:45:44.184Z",
+      "last_pushed_at": "2026-12-08T07:45:44.184Z"
     }
   }
 }

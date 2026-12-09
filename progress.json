@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:45:44.872Z",
+  "generated_at": "2026-12-09T06:44:22.428Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -343,6 +343,17 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2026-12-08T07:45:44.184Z",
       "last_pushed_at": "2026-12-08T07:45:44.184Z"
+    },
+    "math:43": {
+      "kind": "math",
+      "id": "43",
+      "title": "Model Selection: CV, AIC, and BIC",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/43",
+      "path": "math/0043-model-selection-cv-aic-and-bic",
+      "first_solved_at": "2026-12-09T06:44:21.512Z",
+      "last_pushed_at": "2026-12-09T06:44:21.512Z"
     }
   }
 }

@@ -49,7 +49,7 @@ def l1_regularization_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
         y_pred = X @ weights + bias
         w_temp = weights - learning_rate * (X.T @ (y_pred - y)) / len(y)
         bias -= learning_rate * np.mean(y_pred - y)
-        new_weights = np.sign(w_temp) * soft_threshold(w_temp, threshold)
+        new_weights = soft_threshold(w_temp, threshold)
         if np.linalg.norm(new_weights - weights) < tol:
             weights = new_weights
             break

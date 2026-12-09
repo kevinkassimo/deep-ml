@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:45:51.645Z",
+  "generated_at": "2026-12-09T07:46:57.711Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -388,7 +388,7 @@
       "url": "https://www.deep-ml.com/problems/50",
       "path": "problems/0050-implement-lasso-regression-using-ista",
       "first_solved_at": "2026-12-09T07:45:50.921Z",
-      "last_pushed_at": "2026-12-09T07:45:50.921Z",
+      "last_pushed_at": "2026-12-09T07:46:57.130Z",
       "language": "python",
       "lines": 59
     }

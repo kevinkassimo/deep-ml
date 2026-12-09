@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:44:22.428Z",
+  "generated_at": "2026-12-09T07:18:48.208Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -354,6 +354,17 @@
       "path": "math/0043-model-selection-cv-aic-and-bic",
       "first_solved_at": "2026-12-09T06:44:21.512Z",
       "last_pushed_at": "2026-12-09T06:44:21.512Z"
+    },
+    "math:94": {
+      "kind": "math",
+      "id": "94",
+      "title": "Ridge vs Lasso: Constraint Geometry and Soft-Thresholding",
+      "difficulty": "hard",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/94",
+      "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
+      "first_solved_at": "2026-12-09T07:18:47.522Z",
+      "last_pushed_at": "2026-12-09T07:18:47.522Z"
     }
   }
 }

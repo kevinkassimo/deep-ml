@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:18:48.208Z",
+  "generated_at": "2026-12-09T07:24:41.874Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -365,6 +365,19 @@
       "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
       "first_solved_at": "2026-12-09T07:18:47.522Z",
       "last_pushed_at": "2026-12-09T07:18:47.522Z"
+    },
+    "problem:43": {
+      "kind": "problem",
+      "id": "43",
+      "title": "Implement Ridge Regression Loss Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/43",
+      "path": "problems/0043-implement-ridge-regression-loss-function",
+      "first_solved_at": "2026-12-09T07:24:41.169Z",
+      "last_pushed_at": "2026-12-09T07:24:41.169Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
